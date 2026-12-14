@@ -1,0 +1,359 @@
+
+.app {
+  min-height: 100vh;
+  background: #080b16;
+  color: #f8fafc;
+  overflow: hidden;
+}
+
+.navbar {
+  height: 85px;
+  max-width: 1250px;
+  margin: auto;
+  padding: 0 35px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #1c2235;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 23px;
+  font-weight: 750;
+  color: #a78bfa;
+}
+
+.nav-links {
+  display: flex;
+  gap: 38px;
+}
+
+.nav-links a,
+.nav-btn {
+  text-decoration: none;
+  color: #a5acc0;
+  font-size: 14px;
+}
+
+.nav-links a:hover {
+  color: white;
+}
+
+.nav-btn {
+  background: #7655e9;
+  color: white;
+  padding: 13px 20px;
+  border-radius: 8px;
+}
+
+.mobile-menu {
+  display: none;
+}
+
+.hero {
+  max-width: 1250px;
+  min-height: 690px;
+  margin: auto;
+  padding: 90px 35px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.announcement {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #292747;
+  background: #15152b;
+  color: #b7a5ff;
+  padding: 10px 15px;
+  border-radius: 30px;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.status-dot {
+  height: 7px;
+  width: 7px;
+  background: #8b72ff;
+  border-radius: 50%;
+}
+
+.hero h1 {
+  font-size: clamp(48px, 6vw, 76px);
+  line-height: 1.08;
+  letter-spacing: -3px;
+  margin: 28px 0;
+}
+
+.hero h1 span {
+  background: linear-gradient(90deg, #a78bfa, #60a5fa);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-content > p {
+  max-width: 500px;
+  color: #969eb4;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 32px;
+  flex-wrap: wrap;
+}
+
+.hero-actions a {
+  text-decoration: none;
+  padding: 15px 22px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.primary-btn {
+  background: #7655e9;
+  color: white;
+  box-shadow: 0 8px 30px #7655e933;
+}
+
+.secondary-btn {
+  border: 1px solid #34394c;
+  color: #d1d5e2;
+}
+
+.hero-stats {
+  display: flex;
+  gap: 38px;
+  margin-top: 65px;
+  flex-wrap: wrap;
+}
+
+.hero-stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hero-stats strong {
+  font-size: 25px;
+}
+
+.hero-stats small {
+  color: #818ba3;
+  font-size: 11px;
+}
+
+.hero-visual {
+  position: relative;
+}
+
+.hero-visual::before {
+  content: '';
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  background: #7655e9;
+  filter: blur(140px);
+  opacity: .18;
+  top: 15%;
+  left: 20%;
+}
+
+.dashboard-card {
+  position: relative;
+  background: linear-gradient(145deg, #171d31, #101526);
+  border: 1px solid #303952;
+  border-radius: 17px;
+  padding: 27px;
+  box-shadow: 0 25px 80px #00000066;
+}
+
+.dash-header,
+.deployment-status,
+.dash-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dash-label,
+.commit-info > span {
+  color: #7f8ba6;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.dash-header h3 {
+  margin-top: 9px;
+  font-size: 20px;
+}
+
+.live-badge {
+  color: #4ade80;
+  background: #143326;
+  padding: 7px 11px;
+  border-radius: 20px;
+  font-size: 10px;
+}
+
+.deployment-status {
+  margin-top: 35px;
+  padding: 17px;
+  background: #202940;
+  border-radius: 10px;
+  gap: 12px;
+}
+
+.status-icon {
+  background: #164e36;
+  color: #4ade80;
+  width: 35px;
+  height: 35px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+}
+
+.deployment-status div:nth-child(2) {
+  flex: 1;
+}
+
+.deployment-status strong,
+.deployment-status small {
+  display: block;
+}
+
+.deployment-status strong {
+  font-size: 13px;
+}
+
+.deployment-status small {
+  margin-top: 5px;
+  color: #929db5;
+  font-size: 10px;
+}
+
+.success-text {
+  color: #4ade80;
+  font-size: 11px;
+}
+
+.pipeline {
+  display: flex;
+  justify-content: space-between;
+  margin: 45px 5px;
+}
+
+.pipeline-step {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 12px;
+  position: relative;
+}
+
+.pipeline-icon {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #7655e9;
+  background: #292044;
+  color: #b9a5ff;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+.pipeline-step span {
+  font-size: 11px;
+  color: #b5bdd0;
+}
+
+.pipeline-line {
+  position: absolute;
+  width: 75px;
+  height: 2px;
+  background: #7655e9;
+  top: 20px;
+  left: 55px;
+}
+
+.commit-info {
+  border-top: 1px solid #30374a;
+  border-bottom: 1px solid #30374a;
+  padding: 22px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.commit-info strong {
+  font-size: 13px;
+}
+
+.commit-info small {
+  color: #8c98af;
+  font-size: 11px;
+}
+
+.dash-footer {
+  padding-top: 20px;
+  color: #8190a8;
+  font-size: 10px;
+}
+
+@media (max-width: 850px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding-top: 65px;
+  }
+
+  .hero-visual {
+    max-width: 550px;
+    width: 100%;
+    margin: auto;
+  }
+
+  .nav-links,
+  .nav-btn {
+    display: none;
+  }
+
+  .mobile-menu {
+    display: block;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    padding: 0 20px;
+  }
+
+  .hero {
+    padding: 55px 20px;
+  }
+
+  .hero h1 {
+    font-size: 49px;
+  }
+
+  .hero-stats {
+    gap: 22px;
+  }
+
+  .dashboard-card {
+    padding: 17px;
+  }
+
+  .pipeline-line {
+    width: 35px;
+  }
+}
